@@ -8,27 +8,25 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Frontend-Specialist-0072ff?style=for-the-badge&logo=frontendmentor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Disponível%20para%20Freelas-%E2%9C%85-00c6ff?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Remoto%20%2F%20Híbrido-111111?style=for-the-badge&logo=googleearth&logoColor=00c6ff" />
-  <img src="https://img.shields.io/badge/Uberlândia%2C%20MG%20🇧🇷-222222?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20Freelas-%E2%9C%85-00c6ff?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Remoto%20%2F%20H%C3%ADbrido-111111?style=for-the-badge&logo=googleearth&logoColor=00c6ff" />
+  <img src="https://img.shields.io/badge/Uberl%C3%A2ndia%2C%20MG%20%F0%9F%87%A7%F0%9F%87%B7-222222?style=for-the-badge" />
 </div>
+
+---
+
+# Rodrigo Guedes Fernandes
+
+**Full Stack Developer** — foco em JavaScript/React e interfaces responsivas. **Open to Work**
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-```ts
-const rodrigo = {
-  role:       "Frontend Developer & UI Engineer",
-  stack:      ["JavaScript", "TypeScript", "React", "PHP", "MySQL"],
-  foco:       ["UX performática", "Design Systems", "Micro-interações"],
-  ferramentas: ["Figma", "Next.js", "Tailwind", "Supabase", "Storybook"],
-  motto:      "Código limpo, interface memorável, entrega no prazo. ⚡"
-};
-```
-
-Sou desenvolvedor frontend apaixonado por criar produtos digitais que **funcionam bem e impressionam visualmente**.  
-Trabalho com squads multidisciplinares, tenho olhar afiado para UX e gosto de transformar protótipos do Figma em código de produção — pixel a pixel, interação por interação.
+Sou estudante de Ciência da Computação focado em desenvolvimento full stack com JavaScript e React.  
+Gosto de transformar ideias em produtos web claros, responsivos e agradáveis de usar, com atenção a UX e performance.  
+Atualmente busco uma oportunidade júnior/full stack para colaborar com um time, aprender na prática e entregar valor real.  
+Código limpo, interface memorável e atenção aos detalhes. ⚡
 
 ---
 
@@ -55,6 +53,10 @@ Trabalho com squads multidisciplinares, tenho olhar afiado para UX e gosto de tr
 <img alt="Tailwind" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 
 </div>
+
+- **Front-end:** JavaScript (ES6+), TypeScript, React, HTML5 e CSS3 — Responsive Web, UI/UX e Web Performance
+- **Back-end e dados:** Node.js, PHP, MySQL e REST APIs
+- **Ferramentas e design:** Git, Figma, Next.js e Tailwind CSS
 
 ---
 
@@ -92,6 +94,8 @@ Trabalho com squads multidisciplinares, tenho olhar afiado para UX e gosto de tr
 
 </div>
 
+**EloGente** — [sistema de gestão de funcionários e ponto eletrônico](https://elogente.onrender.com)
+
 ---
 
 ## 📊 GitHub Stats
@@ -111,13 +115,13 @@ Trabalho com squads multidisciplinares, tenho olhar afiado para UX e gosto de tr
 
 <div align="center">
 
-Estou aberto a **freelas**, **contratos remotos** e **oportunidades de colaboração**.  
+Estou aberto a **oportunidades júnior/full stack**, freelas e colaborações remotas.  
 Me chama, respondo rápido! 👇
 
 <br/>
 
 <a href="https://elogente.onrender.com" target="_blank">
-  <img src="https://img.shields.io/badge/🌐%20Portfolio-rodrigodev.net-00c6ff?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-rodrigodev.net-00c6ff?style=for-the-badge&labelColor=0d1117" />
 </a>
 
 <br/><br/>
