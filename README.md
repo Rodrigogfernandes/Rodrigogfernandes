@@ -81,12 +81,12 @@ Trabalho com squads multidisciplinares, tenho olhar afiado para UX e gosto de tr
 | Login & Cadastro Moderno | To-Do List | Git Master Pro |
 |:---:|:---:|:---:|
 | <a href="https://github.com/Rodrigogfernandes/LoginModerno"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/LoginModerno/blob/main/assets/img/exemple.gif" alt="Login Moderno" /></a> | <a href="https://github.com/Rodrigogfernandes/To-Do-List"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/To-Do-List/blob/main/assets/img/ToDoList.gif" alt="To-Do List" /></a> | <a href="https://github.com/Rodrigogfernandes/Git-Master-Pro"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/Git-Master-Pro/blob/main/src/img/image.png" alt="Git Master Pro" /></a> |
-| Auth UI com animações e validação em tempo real | Gerenciador de tarefas com localStorage e drag & drop | Dashboard para gestão de repos GitHub |
+| Auth UI com animações e validação em tempo real | Gerenciador de tarefas com localStorage e drag & drop | Aprender Git em 42 níveis, terminal simulado |
 
 | Página para Clínica | Portfolio Clean | Registro de Pacientes |
 |:---:|:---:|:---:|
 | <a href="https://github.com/Rodrigogfernandes/pagina-clinica"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/pagina-clinica/blob/main/assets/img/gif/image.gif" alt="Página Clínica" /></a> | <a href="https://github.com/Rodrigogfernandes/PortfolioClean"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/PortfolioClean/blob/main/assets/img/index.gif" alt="Portfolio Clean" /></a> | <a href="https://github.com/Rodrigogfernandes/Registro-de-Pacientes"><img width="230" height="150" src="https://github.com/Rodrigogfernandes/Registro-de-Pacientes/blob/main/src/assets/images/image.gif" alt="Registro de Pacientes" /></a> |
-| Landing page institucional responsiva | Portfólio pessoal minimalista e elegante | Sistema CRUD para gestão clínica com PHP + MySQL |
+| Landing page institucional responsiva | Portfólio pessoal minimalista e elegante | Pacientes offline: Electron, Node e MongoDB |
 
 > 💡 Clique em qualquer projeto para acessar o repositório com screenshots, backlog e instruções completas de execução.
 
@@ -116,7 +116,7 @@ Me chama, respondo rápido! 👇
 
 <br/>
 
-<a href="https://rodrigodev.net" target="_blank">
+<a href="https://elogente.onrender.com" target="_blank">
   <img src="https://img.shields.io/badge/🌐%20Portfolio-rodrigodev.net-00c6ff?style=for-the-badge&labelColor=0d1117" />
 </a>
 
